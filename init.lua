@@ -1,2 +1,3 @@
-require("config.settings")
-require("config.lazy")
+require("settings")
+require("plugins")
+require("themes")
